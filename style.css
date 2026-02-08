@@ -1,0 +1,42 @@
+body {background-color: #2c2b2b;
+opacity: 0.8;
+background-image: linear-gradient(to right, #f7456c, #f7456c 11.5px, #2c2b2b 11.5px, #2c2b2b );
+background-size: 23px 100%;}
+
+h1 {background-color:red; font-family: sans-serif;color:black; border-style:dotted; border-top-left-radius: 10cm; border-top-right-radius
+: 10cm;border-bottom-left-radius: 10cm;border-bottom-right-radius: 10cm;text-align: center ;}
+
+p{margin: 0%; position: absolute; left: 65%; top: 62%; font-size: 130%; color: rgb(255, 255, 255);}
+
+img { margin: 0%; position: absolute; left: 60%; top: 40%;}
+
+.coeur {margin: 0%; position: absolute; left: 20%; top: 62%; font-size: 130%; color: rgb(255, 255, 255);}
+
+.img {margin: 0%; position: absolute; left: 20%; top: 20%;}
+
+.contact {margin: 0%; position: absolute; top: 50%; left: 35%; border-style: ridge; font-size: 200%; border-top-left-radius: 1cm; border-top-right-radius: 1cm;
+border-bottom-left-radius: 1cm;border-bottom-right-radius: 1cm
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #524b4b33;;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #2e2d2d;}
